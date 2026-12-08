@@ -2,6 +2,7 @@ export default function Contact() {
   return (
     <section id="contact" className="section">
       <h2>Contact</h2>
+      <p className="contact-location">Based in Tampa, Florida</p>
       <div className="email-container">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="#667eea" className="email-icon">
           <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
@@ -10,9 +11,12 @@ export default function Contact() {
           bour.anahel14@gmail.com
         </a>
       </div>
+      <div className="phone-container">
+        <a href="tel:+17272775707" className="email-link">(727) 277-5707</a>
+      </div>
       <div className="social-links">
         <a 
-          href="https://linkedin.com/in/anahel-bour" 
+          href="https://www.linkedin.com/in/anahel-bour/"
           target="_blank" 
           rel="noopener noreferrer"
           className="social-button linkedin-button"

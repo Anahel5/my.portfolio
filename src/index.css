@@ -173,6 +173,7 @@ html {
 
 .home-content {
   flex: 1;
+  min-width: 0;
 }
 
 .about-card {
@@ -201,6 +202,63 @@ html {
 .about-text strong {
   color: #667eea;
   font-weight: 600;
+}
+
+.professional-title {
+  color: #4f5fbf;
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.profile-location {
+  color: #666;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.about-text a {
+  color: #4f5fbf;
+  font-weight: 600;
+  text-underline-offset: 3px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.skill-card {
+  background: white;
+  padding: 1.75rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.skill-card h3 {
+  color: #4f5fbf;
+  margin-bottom: 1rem;
+}
+
+.skill-list {
+  padding-left: 1.2rem;
+  color: #555;
+}
+
+.skill-list li {
+  margin-bottom: 0.4rem;
+  overflow-wrap: anywhere;
+}
+
+.cert-meta {
+  overflow-wrap: anywhere;
+}
+
+.contact-location, .phone-container {
+  text-align: center;
 }
 
 .tags-center {
@@ -233,7 +291,7 @@ html {
 /* Ensure all cards are centered */
 .projects-grid, .certificates-grid, .achievements-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 2rem;
   margin-top: 2rem;
   justify-items: center; /* Center grid items */
@@ -551,7 +609,7 @@ html {
 }
 
 /* Mobile Navigation Styles */
-@media (max-width: 768px) {
+@media (max-width: 1100px) {
   .menu-toggle {
     display: flex;
     z-index: 1001;
@@ -618,6 +676,9 @@ html {
     overflow: visible;
   }
 
+}
+
+@media (max-width: 768px) {
   /* Other existing mobile styles */
   .home-container {
     flex-direction: column;

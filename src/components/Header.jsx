@@ -19,6 +19,8 @@ export default function Header() {
           className="menu-toggle"
           onClick={toggleMenu}
           aria-label="Toggle navigation menu"
+          aria-expanded={isMenuOpen}
+          aria-controls="primary-navigation"
         >
           <span className={`hamburger ${isMenuOpen ? 'open' : ''}`}></span>
           <span className={`hamburger ${isMenuOpen ? 'open' : ''}`}></span>
@@ -26,9 +28,10 @@ export default function Header() {
         </button>
 
         {/* Navigation Links - REORDERED */}
-        <ul className={`navlinks ${isMenuOpen ? 'nav-open' : ''}`}>
+        <ul id="primary-navigation" className={`navlinks ${isMenuOpen ? 'nav-open' : ''}`}>
           <li><a href="#home" onClick={closeMenu}>Home</a></li>
           <li><a href="#experience" onClick={closeMenu}>Experience</a></li>
+          <li><a href="#skills" onClick={closeMenu}>Skills</a></li>
           <li><a href="#certificates" onClick={closeMenu}>Certificates</a></li>
           <li><a href="#projects" onClick={closeMenu}>Projects</a></li>
           <li><a href="#hardware-projects" onClick={closeMenu}>Hardware</a></li>

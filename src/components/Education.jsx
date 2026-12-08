@@ -5,12 +5,19 @@ export default function Education() {
     <section id="education" className="section">
       <h2>Education</h2>
       <div className="projects-grid">
+
+        <div className="achievement-card">
+          <h3>B.S. Computer Science</h3>
+          <p>University of Central Florida</p>
+          <p><strong>August 2023 – Expected December 2026</strong></p>
+          <p>Orlando, FL</p>
+        </div>
         
         {/* Academic Honors */}
         <div className="achievement-card">
           <div className="achievement-badge bg-blue-600 text-white font-bold px-3 py-1 rounded-full inline-block mb-3 text-sm"></div>
           <h3>UCF Honors & GPA</h3>
-          <p className="mb-2">Cumulative GPA: 3.56</p>
+          <p className="mb-2">Cumulative GPA: 3.4 / 4.00</p>
           <ul className="coursework-list">
             <li><strong>President's Honor Roll</strong> (Fall 2023)</li>
             <li><strong>Dean's List</strong> (Fall 2024)</li>
@@ -48,8 +55,13 @@ export default function Education() {
         {/* Specialized Coursework */}
         <div className="achievement-card">
           <h3>Advanced Coursework</h3>
-          <p>B.S. in Computer Science (Expected 2027) with a focus on security:</p>
+          <p>Relevant coursework in cybersecurity, systems, and computer science:</p>
           <ul className="coursework-list">
+            <li><strong>Computer Security & Privacy</strong> (Graduate-Level)</li>
+            <li><strong>Cyber Defense Analysis</strong></li>
+            <li><strong>Cryptography & Information Security</strong></li>
+            <li><strong>Secure Operating Systems Administration</strong></li>
+            <li><strong>Operating Systems</strong></li>
             <li><strong>Secure Cloud Computing</strong> (CIS 4524)</li>
             <li><strong>Secure Software Development</strong> (CIS 4615)</li>
             <li><strong>Secure Operating Systems & Networks</strong> (CIS 4361)</li>
@@ -65,6 +77,7 @@ export default function Education() {
           <h3>Certifications</h3>
           <div className="tech-tags mt-2">
             <span className="tech-tag border border-blue-400">CompTIA Security+</span>
+            <span className="tech-tag border border-blue-400">CompTIA / TestOut CyberDefense Pro</span>
             <span className="tech-tag border border-orange-500 bg-orange-50">AWS Academy Graduate</span>
             <span className="tech-tag border border-blue-400">Google Cybersecurity Professional</span>
           </div>

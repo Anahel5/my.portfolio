@@ -19,20 +19,25 @@ export default function Certificates() {
             <div><strong>Code:</strong> f8c1be44109a4840a89cdbba2e7aff82</div>
           </div>
           <a 
-            href="http://verify.CompTIA.org" 
+            href="https://cp.certmetrics.com/comptia/en/public/verify/credential"
             target="_blank" 
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="cert-link"
           >
             View Credential
           </a>
         </div>
 
-        {/* NEW AWS Academy Graduate Badge */}
         <div className="cert-card">
-          <h3>AWS Academy Graduate - Cloud Security Foundations</h3>
+          <h3>CompTIA / TestOut CyberDefense Pro</h3>
+          <p>Completed the CyberDefense Pro certification through CompTIA/TestOut.</p>
+        </div>
+
+        {/* AWS Academy Graduate Training Badge */}
+        <div className="cert-card">
+          <h3>AWS Academy Graduate — Cloud Security Foundations</h3>
           <p>
-            Demonstrates knowledge of AWS cloud security concepts, including identity and access management, 
+            Training badge covering AWS cloud security concepts, including identity and access management,
             data encryption, and network security. Validates understanding of the AWS Shared Responsibility Model 
             and various compliance frameworks.
           </p>
@@ -42,7 +47,7 @@ export default function Certificates() {
           <a 
             href="https://www.credly.com/badges/bd981733-3a99-4021-92b6-299c363c4402"
             target="_blank" 
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="cert-link"
           >
             View Credential
@@ -62,7 +67,7 @@ export default function Certificates() {
           <a
             href="https://www.coursera.org/account/accomplishments/specialization/certificate/IISQSKL56UTB"
             target="_blank" 
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="cert-link"
           >
             View Credential
