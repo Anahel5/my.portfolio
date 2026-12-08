@@ -3,6 +3,24 @@ export default function Projects() {
     <section id="projects" className="section">
       <h2>Projects</h2>
       <div className="projects-grid">
+
+        {/* ASKPOLARIS */}
+        <div className="project-card">
+          <h3>AskPolaris (AskOrb)</h3>
+          <p>A U.S. Space Force-sponsored senior design project built with a team to support AI-assisted IT troubleshooting and knowledge sharing. Developed personalized guidance, streaming chat, searchable solutions, and review features. Implemented Microsoft Entra ID sign-in, role-based access, and account and device access controls. Built resumable ticket-export imports with background AI analysis and added administrator-managed emergency announcements. The platform connects a React and TypeScript frontend with Python, Flask, and Azure services.</p>
+          <div className="tech-tags">
+            <span className="tech-tag">React</span>
+            <span className="tech-tag">TypeScript</span>
+            <span className="tech-tag">Python</span>
+            <span className="tech-tag">Flask</span>
+            <span className="tech-tag">Azure OpenAI</span>
+            <span className="tech-tag">Azure AI Search</span>
+            <span className="tech-tag">Azure SQL</span>
+            <span className="tech-tag">Azure Storage</span>
+            <span className="tech-tag">Microsoft Entra ID</span>
+            <span className="tech-tag">Teamwork</span>
+          </div>
+        </div>
         
         {/* NEW PROJECT: KNIGHTHOOT */}
         <div className="project-card">
