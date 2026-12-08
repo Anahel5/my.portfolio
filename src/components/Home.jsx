@@ -50,6 +50,25 @@ export default function Home() {
               incident response, secure systems, and practical AI-assisted IT support.
             </p>
 
+            <div className="resume-actions">
+              <a
+                href="/Anahel_Bour_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="View Anahel Bour's resume (opens in a new tab)"
+                className="github-button resume-view-button"
+              >
+                View Resume
+              </a>
+              <a
+                href="/Anahel_Bour_Resume.pdf"
+                download="Anahel_Bour_Resume.pdf"
+                className="github-button"
+              >
+                Download Resume
+              </a>
+            </div>
+
             <div className="tags-center mt-4">
               <span className="tech-tag">Identity Management</span>
               <span className="tech-tag">Network Security</span>
